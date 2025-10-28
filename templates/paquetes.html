@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Paquetes</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<div class="container">
+    <h2>Lista de Paquetes</h2>
+    <a href="{{ url_for('paquetes_create') }}"> Nuevo Paquete</a>
+    <a href="/">Inicio</a>
+    <a href="{{ url_for('galeria') }}"> Ver Galería</a>
+
+    <table class="table">
+        <tr>
+            <th>ID</th>
+            <th>Destino</th>
+            <th>Precio</th>
+            <th>Duración</th>
+            <th>Acciones</th>
+        </tr>
+        {% for p in paquetes %}
+        <tr>
+            <td>{{ p.id }}</td>
+            <td>{{ p.destino }}</td>
+            <td>{{ p.precio }}</td>
+            <td>{{ p.duracion }}</td>
+            <td>
+                <a href="{{ url_for('paquetes_edit', id=p.id) }}" class="btn-edit">Editar</a>
+                <a href="{{ url_for('paquetes_delete', id=p.id) }}" class="btn-delete"> Eliminar</a>
+
+            </td>
+        </tr>
+        {% endfor %}
+    </table>
+</div>
+</body>
+</html>

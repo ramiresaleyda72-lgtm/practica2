@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Sistema de Reservas de Viajes</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<div class="container">
+    <h1>Sistema de Reservas de Viajes</h1>
+    <h2>Menú Principal</h2>
+
+    <div class="menu">
+        <a href="{{ url_for('paquetes_list') }}" class="btn">Paquetes</a>
+        <a href="{{ url_for('clientes_list') }}" class="btn">Clientes</a>
+        <a href="{{ url_for('reservas_list') }}" class="btn"> Reservas</a>
+        <a href="{{ url_for('ventas_list') }}" class="btn">Ventas Totales</a>
+    </div>
+</div>
+
+<!-- Sección de bienvenida con imagen -->
+ <center>
+<section class="hero">
+    <img src="{{ url_for('static', filename='img/bol.png') }}" alt="bol" class="hero-img">
+     
+    <div class="overlay">
+        
+        <h2>¡Visítanos y conoce lugares mágicos!</h2>
+        <p>Explora destinos únicos, vive aventuras inolvidables y reserva tus viajes con nosotros.</p>
+    </div>
+</section></center>
+
+</body>
+</html>

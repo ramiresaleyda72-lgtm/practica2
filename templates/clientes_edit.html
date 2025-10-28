@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Editar Cliente</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<div class="container">
+    <h2>Editar Cliente</h2>
+    <form method="POST" action="{{ url_for('clientes_update') }}">
+        <input type="hidden" name="id" value="{{ cliente.id }}">
+        <label>Nombre:</label><br>
+        <input type="text" name="nombre" value="{{ cliente.nombre }}" required><br>
+        <label>Email:</label><br>
+        <input type="email" name="email" value="{{ cliente.email }}" required><br>
+        <label>Teléfono:</label><br>
+        <input type="text" name="telefono" value="{{ cliente.telefono }}"><br>
+        <button type="submit">Actualizar</button>
+    </form>
+    <a href="{{ url_for('clientes_list') }}">🔙 Volver</a>
+</div>
+</body>
+</html>

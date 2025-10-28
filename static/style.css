@@ -1,0 +1,147 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f8f9fa;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    width: 80%;
+    margin: 20px auto;
+    background: rgb(241, 238, 241);
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0px 0px 8px #ccc;
+}
+
+.table {
+    background-color: #e9f1f9;
+}
+
+h1, h2 {
+    text-align: center;
+    color: #090909;
+}
+
+a {
+    text-decoration: none;
+    color: white;
+    background: #323a87;
+    padding: 8px 12px;
+    border-radius: 4px;
+}
+
+a:hover {
+    background: #5958b5;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+table th, table td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: center;
+}
+
+table th {
+    background-color: #486b8e;
+    color: white;
+}
+
+form input, form select {
+    width: 95%;
+    padding: 8px;
+    margin: 8px 0;
+}
+
+button {
+    background-color: #28a745;
+    border: none;
+    color: white;
+    padding: 10px 15px;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+button:hover {
+    background-color: #218838;
+}
+
+.hero {
+    position: relative;
+    height: 400px;
+    margin-top: 40px;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.hero-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: brightness(70%);
+}
+
+.overlay {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: white;
+    width: 70%;
+    background-color: rgba(0, 0, 0, 0.4);
+    padding: 30px;
+    border-radius: 15px;
+}
+
+.overlay h2 {
+    font-size: 2em;
+    margin-bottom: 10px;
+    color: #79b2ee;
+}
+
+.overlay p {
+    font-size: 1.1em;
+}
+
+.btn-edit, .btn-delete {
+    padding: 6px 12px;
+    border-radius: 6px;
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    margin-right: 5px;
+    transition: 0.3s ease;
+}
+
+/* Botón Editar */
+.btn-edit {
+    background-color: #f4c542; /* amarillo */
+}
+
+.btn-edit:hover {
+    background-color: #d1a910;
+}
+
+/*  Botón Eliminar */
+.btn-delete {
+    background-color: #e74c3c; /* rojo */
+}
+
+.btn-delete:hover {
+    background-color: #c0392b;
+}
+
+.btn-edit, .btn-delete {
+    box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+
+.btn-edit:hover, .btn-delete:hover {
+    transform: scale(1.05);
+}
+

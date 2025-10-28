@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Galería de Destinos</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <style>
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background-color: #f4f7f9;
+            margin: 0;
+            padding: 0;
+            text-align: center;
+        }
+
+        h1 {
+            color: #2c3e50;
+            margin-top: 30px;
+        }
+
+        h2{
+            color: #2c3e50;
+            margin-top: 30px;
+            text-align: justify;
+        }
+
+
+        a {
+            background-color: #1c435d;
+            color: white;
+            text-decoration: none;
+            padding: 10px 20px;
+            margin: 15px;
+            border-radius: 8px;
+           
+        }
+
+        a:hover {
+            background-color: #503788;
+        }
+
+        /* Galería con descripciones */
+        .galeria {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            padding: 40px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.15);
+            transition: transform 0.3s;
+            overflow: hidden;
+        }
+
+        .card:hover {
+            transform: scale(1.03);
+        }
+
+        .card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .card h3 {
+            margin: 10px 0 5px;
+            color: #2c3e50;
+        }
+
+        .card p {
+            color: #555;
+            font-size: 14px;
+            padding: 0 15px 15px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Galería de Destinos Turísticos</h1>
+     
+    <a href="{{ url_for('paquetes_list') }}">Volver a Paquetes</a><br>
+    
+    <br><h2>Tours de naturaleza y vida salvaje</h2>
+    <div class="galeria">
+        <!-- Isla del Sol -->
+        <div class="card">
+            <img src="{{ url_for('static', filename='img/islaSol.jpg') }}" alt="Isla del Sol">
+            <h3>Isla del Sol</h3>
+            <p>Ubicada en el Lago Titicaca, esta isla sagrada es conocida por sus paisajes naturales y ruinas incas.</p>
+        </div>
+
+        <!-- Lago Titicaca -->
+        <div class="card">
+            <img src="{{ url_for('static', filename='img/lagoT.jpg') }}" alt="Lago Titicaca">
+            <h3>Lago Titicaca</h3>
+            <p>El lago navegable más alto del mundo, compartido entre Bolivia y Perú, rodeado de historia y cultura.</p>
+        </div>
+
+        <!-- Parque Sajama -->
+        <div class="card">
+            <img src="{{ url_for('static', filename='img/parqueS.jpg') }}" alt="Parque Sajama">
+            <h3>Parque Nacional Sajama</h3>
+            <p>Protege al majestuoso volcán Sajama y una biodiversidad única en el altiplano boliviano.</p>
+        </div>
+
+        <!-- Salar de Uyuni -->
+        <div class="card">
+            <img src="{{ url_for('static', filename='img/salar_uyuni.jpg') }}" alt="Salar de Uyuni">
+            <h3>Salar de Uyuni</h3>
+            <p>El mayor desierto de sal del mundo, un paisaje surrealista que refleja el cielo como un espejo.</p>
+        </div>
+
+        <!-- Tiwanaku -->
+        <div class="card">
+            <img src="{{ url_for('static', filename='img/tiwanaku.jpg') }}" alt="Tiwanaku">
+            <h3>Tiwanaku</h3>
+            <p>Antiguo centro ceremonial preincaico, Patrimonio de la Humanidad por su importancia arqueológica.</p>
+        </div>
+
+        <!-- Chacaltaya -->
+        <div class="card">
+            <img src="{{ url_for('static', filename='img/Chacaltaya.jpg') }}" alt="Chacaltaya">
+            <h3>Chacaltaya</h3>
+            <p>principalmente de naturaleza y aventura, destacando el Observatorio Astrofísico y la antigua pista de esquí de alta montaña, que ahora es un mirador natural.</p>
+        </div>
+    </div>
+
+        <h2>Recorridos a Pie</h2>
+        <div class="galeria">
+
+        <!-- La Paz -->
+        <div class="card">
+            <img src="{{ url_for('static', filename='img/lapaz.jpg') }}" alt="Lapaz">
+            <h3>La Paz</h3>
+            <p>Recorre la Plaza Murillo, rodeada de edificios gubernamentales y la Catedral, y la Plaza de los Héroes, donde se encuentra la Basílica de San Francisco, destaca por su arquitectura barroca mestiza.</p>
+        </div>
+
+        <!-- Sucre -->
+        <div class="card">
+            <img src="{{ url_for('static', filename='img/Sucre.jpg') }}" alt="Sucre">
+            <h3>Sucre</h3>
+            <p>el centro histórico con edificios patrimoniales como la Casa de la Libertad y el Castillo de la Glorieta, así como atracciones naturales como el Parque Cretácico y el Cañón de Icla.</p>
+        </div>
+
+         <!-- Atacama -->
+        <div class="card">
+            <img src="{{ url_for('static', filename='img/sauyu.jpg') }}" alt="sauyu">
+            <h3>A las Salinas de Uyuni</h3>
+            <p>Embárcate en un viaje épico desde Puno hasta las fascinantes salinas de Uyuni.</p>
+        </div>
+
+        <!-- Cristo de la concordia -->
+        <div class="card">
+            <img src="{{ url_for('static', filename='img/cristo_concordia.jpg') }}" alt="cristo_concordia">
+            <h3>Cristo de la Concordia</h3>
+            <p>Es una de las estatuas de Cristo más grandes del mundo, con una altura de 34.20 metros y ubicada en la cima del cerro San Pedro.</p>
+        </div>
+    </div>
+</body>
+</html>
+
+

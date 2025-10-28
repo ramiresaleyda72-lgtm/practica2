@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ventas Totales</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<div class="container">
+    <h2>Ventas Totales por Destino</h2>
+    <a href="/"> Inicio</a>
+    <table class="table">
+        <tr>
+            <th>Destino</th>
+            <th>Total de Reservas</th>
+            <th>Total de Ventas (Bs)</th>
+        </tr>
+        {% for v in ventas %}
+        <tr>
+            <td>{{ v.destino }}</td>
+            <td>{{ v.total_reservas }}</td>
+            <td>{{ v.total_ventas }}</td>
+        </tr>
+        {% endfor %}
+    </table>
+</div>
+</body>
+</html>
